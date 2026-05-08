@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+  
+    .todo-container {
+      max-width: 400px;
+      margin: 50px auto;
+      background: #ffffff;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      padding: 20px;
+    }
+  
+    h1 {
+      text-align: center;
+      color: #4caf50;
+      margin-bottom: 20px;
+      font-size: 24px;
+      text-transform: uppercase;
+    }
+  
+    input#taskInput {
+      width: calc(100% - 110px);
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      margin-right: 10px;
+      font-size: 16px;
+    }
+  
+    button#addTaskBtn {
+      padding: 10px 20px;
+      border: none;
+      background: #4caf50;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  
+    button#addTaskBtn:hover {
+      background: #45a049;
+    }
+  
+    .filters {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+  
+    .filters button {
+      padding: 8px 16px;
+      border: none;
+      background: #ddd;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+  
+    .filters button:hover {
+      background: #4caf50;
+      color: white;
+    }
+  
+    ul#taskList {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+  
+    .task {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      transition: all 0.3s;
+    }
+  
+    .task:hover {
+      background: #f1f1f1;
+    }
+  
+    .task label {
+      flex: 1;
+      font-size: 16px;
+      margin-left: 10px;
+      color: #555;
+    }
+  
+    .task button {
+      border: none;
+      background: #f44336;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+  
+    .task button.dellBtn {
+      background: #e53935;
+      margin-left: 1%;
+    }
+
+    .task button.dellBtn:hover {
+      background: #c62828;
+    }
+
+    .task button.changeBtn {
+      background: #0206e4;
+    }
+
+    .task button.changeBtn:hover {
+      background: #0006b5;
+    }
+
+  </style>
+    
+</head>
+<body>
+  <div class="todo-container">
+    <h1>Todo List</h1>
+    <input type="text" id="taskInput" placeholder="Введите задачу">
+    <button id="addTaskBtn">Добавить</button>
+    <div class="filters">
+      <button id="showAll">Показать все</button>
+      <button id="showCompleted">Выполненные</button>
+      <button id="showNotCompleted">Не выполненные</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>

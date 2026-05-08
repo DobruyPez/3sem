@@ -1,0 +1,5 @@
+1984,111.11,13/05/2020
+Brave New World,125.50,01/01/2018
+To Kill a Mockingbird,90.75,11/07/2015
+The Great Gatsby,100.00,10/10/2010
+Moby Dick,75.25,18/10/1851

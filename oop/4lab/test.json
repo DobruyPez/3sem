@@ -1,0 +1,48 @@
+[
+
+  {
+    "Name": "Moby Dick",
+    "Price": 75.25,
+    "PublishDate": {
+      "Day": 18,
+      "Month": 10,
+      "Year": 1851
+    }
+  },
+  {
+    "Name": "1984",
+    "Price": 111.11,
+    "PublishDate": {
+      "Day": 13,
+      "Month": 5,
+      "Year": 2020
+    }
+  },
+  {
+    "Name": "Brave New World",
+    "Price": 125.50,
+    "PublishDate": {
+      "Day": 1,
+      "Month": 1,
+      "Year": 2018
+    }
+  },
+  {
+    "Name": "To Kill a Mockingbird",
+    "Price": 90.75,
+    "PublishDate": {
+      "Day": 11,
+      "Month": 7,
+      "Year": 2015
+    }
+  },
+  {
+    "Name": "The Great Gatsby",
+    "Price": 100.00,
+    "PublishDate": {
+      "Day": 10,
+      "Month": 10,
+      "Year": 2010
+    }
+  }
+]

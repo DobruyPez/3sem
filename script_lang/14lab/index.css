@@ -1,0 +1,128 @@
+
+.moves-display {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    margin: 0;
+    color: black;
+}
+
+.reload-button {
+    position: fixed;
+    top: 60px; 
+    right: 10px;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #9daf4c;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.reload-button:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+}
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 350px;
+    width: 100%;
+    z-index: 9999;
+    animation: fadeIn 0.5s ease, bounceIn 0.8s ease;
+    transition: transform 0.3s ease;
+}
+
+.popup h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.popup button {
+    padding: 14px 24px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+.popup button:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.popup.lose {
+    background-color: #f8d7da;
+    border: 2px solid #f5c6cb;
+    animation: shake 0.5s ease-out infinite;
+}
+
+.popup.lose h2 {
+    color: #721c24;
+}
+
+.popup.win {
+    background-color: #d4edda;
+    border: 2px solid #c3e6cb;
+}
+
+.popup.win h2 {
+    color: #155724;
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: translate(-50%, -50%) scale(0.8);
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+
+.popup {
+    background-image: linear-gradient(135deg, #f2f2f2 25%, transparent 25%) -50px -50px,
+                      linear-gradient(225deg, #f2f2f2 25%, transparent 25%) -50px -50px;
+    background-size: 100px 100px;
+    background-position: 0 0, 50px 50px;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

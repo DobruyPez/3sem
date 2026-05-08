@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+    .matrix-container {
+        display: grid;
+        grid-template-rows: repeat(var(--n), 1fr);
+        grid-template-columns: repeat(var(--n), 1fr);
+        gap: 5px;
+        margin: 20px;
+        border: 5px solid #333;
+        width: calc(var(--n) * 40px + 10px);
+        height: calc(var(--n) * 40px + 10px);
+        border-radius: 10px;
+    }
+
+    .matrix-container div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        background-color: #f3f3f3;
+        box-sizing: border-box;
+        border-radius: 5px;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .matrix-container div:hover {
+        background-color: #aaf1a2;
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+
+    .matrix-container div:nth-child(-n + var(--n)) {
+        border-top: 3px solid #0074d9;
+    }
+
+    .matrix-container div:nth-last-child(-n + var(--n)) {
+        border-bottom: 3px solid #0074d9;
+    }
+
+    .matrix-container div:not(:empty) {
+        background-color: #ffecb3;
+        font-weight: bold;
+    }
+
+    .matrix-container div:nth-child(odd) {
+        background-color: #ffeb3b;
+    }
+
+    .matrix-container div:nth-child(even) {
+        background-color: #c8e6c9;
+    }
+    </style>
+</head>
+<body>    
+    <script src="index.js"></script>
+</body>
+</html>

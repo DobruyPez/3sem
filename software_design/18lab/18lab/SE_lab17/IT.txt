@@ -1,0 +1,27 @@
+   id  datatype    idtype      Line     value     Scope
+   fi       INT         F         1         0
+    x       INT         P         1         0         fi
+    y       INT         P         1         0         fi
+    z       INT         V         3         0         fi
+   fs       STR         F         7
+    a       STR         P         7         fs
+    b       STR         P         7         fs
+    c       STR         V         9         fs
+subst       STR         F        10         fs
+    a       STR         P        10         subst
+    p       INT         P        10         0         subst
+    n       INT         P        11         0         subst
+   L0       INT         L        12         1         fs
+   L1       INT         L        12         3         fs
+ main       INT         F        15         0
+    x       INT         V        17         0         main
+    y       INT         V        18         0         main
+    z       INT         V        19         0         main
+   sa       STR         V        20         main
+   sb       STR         V        21         main
+   L2       INT         L        23         1         main
+   L3       INT         L        24         5         main
+   L5       STR         L        26      '1234567890'         main
+   L5       INT         L        33         0         main
+   sc       STR         V        38
+strle       INT         V        39         0

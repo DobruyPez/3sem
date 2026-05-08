@@ -1,0 +1,13 @@
+01.11.2024 13:06:29, INFO: Index is out of bounds.
+01.11.2024 13:06:31, INFO: Index is out of bounds.
+01.11.2024 13:07:29, INFO: Index is out of bounds.
+01.11.2024 13:08:54, INFO: Index is out of bounds.
+01.11.2024 13:17:48, INFO: Index is out of bounds.
+14.11.2024 0:41:09, INFO: Index is out of bounds.
+14.11.2024 12:09:38, INFO: invalid year
+14.11.2024 12:09:45, INFO: invalid year
+14.11.2024 12:10:46, INFO: price can not be < 0
+14.11.2024 12:11:08, INFO: File not found: D:\laby\3_sem\oop\4lab\test1S.txt
+14.11.2024 12:11:21, INFO: File not found: D:\laby\3_sem\oop\4lab\test1.json
+14.11.2024 12:24:29, INFO: Product: price can not be < 0
+14.11.2024 18:05:53, INFO: Product: price can not be < 0

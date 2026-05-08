@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма для заполнения</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <form id="form">
+        <h2>Заполните форму:</h2>
+        
+        <label for="last-name">Фамилия</label><br>
+        <input type="text" id="last-name" name="last-name">
+        <div id="last-name-error" class="error"></div><br>
+        
+        <label for="first-name">Имя</label><br>
+        <input type="text" id="first-name" name="first-name">
+        <div id="first-name-error" class="error"></div><br>
+        
+        <label for="email">E-mail</label><br>
+        <input type="email" id="email" name="email">
+        <div id="email-error" class="error"></div><br>
+        
+        <label for="phone">Телефон (0xx)xxx-xx-xx</label><br>
+        <input type="tel" id="phone" name="phone">
+        <div id="phone-error" class="error"></div><br>
+        
+        <label for="city">Город</label><br>
+        <select id="city" name="city">
+            <option value="brest">Брест</option>
+            <option value="minsk">Минск</option>
+            <option value="gomel">Гомель</option>
+            <option value="vitebsk">Витебск</option>
+            <option value="mogilev">Могилев</option>
+            <option value="grodno">Гродно</option>
+        </select><br><br>
+        
+        <label>
+            <input type="checkbox" name="bgtu" id="bgtu">
+            Я учусь в БГТУ
+        </label><br><br>
+        
+        <label>На каком курсе Вы учитесь?</label>
+        <input type="radio" id="course1" name="course" value="1">
+        <label for="course1">1</label>
+        <input type="radio" id="course2" name="course" value="2">
+        <label for="course2">2</label>
+        <input type="radio" id="course3" name="course" value="3">
+        <label for="course3">3</label>
+        <input type="radio" id="course4" name="course" value="4">
+        <label for="course4">4</label><br><br>
+        
+        <label for="about">Расскажите о себе</label><br>
+        <textarea id="about" name="about" rows="4" cols="50"></textarea>
+        <div id="about-error" class="error"></div><br>
+        
+        <button type="button" id="validate-btn">Проверить</button>
+    </form>    
+  <script src="index.js"></script>
+</body>
+</html>
