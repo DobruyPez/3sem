@@ -1,0 +1,41 @@
+# Visual Studio temp files
+.vs/
+*.ipch
+*.VC.db
+*.opendb
+
+# Build artifacts
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Media files (video, archives, docs) - то, что вызвало ошибку
+*.mp4
+*.mp3
+*.avi
+*.mov
+*.zip
+*.rar
+*.7z
+*.pptx
+*.docx
+*.pdf
+
+# C++ specific
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+
+# C# specific
+packages/
+*.nupkg
+
+# User files
+*.user
+*.suo
+*.userprefs
